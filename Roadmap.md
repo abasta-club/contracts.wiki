@@ -33,6 +33,7 @@ Automatización:
 * ERC 20
 
 **MAY-JUL:**
+
 Upgrades marketplace:
 * lista predictiva para sugerir pedido semanal
 * pasarela de pagos crypto (DAI, token propio)
