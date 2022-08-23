@@ -1,19 +1,19 @@
 **AGO:**
 * SFT mint interno en testnet
 * Definición de tokenomics ERC20:
-* *  Minteo: 1% de lo gastado en marketplace
-* *  Airdrop: 
-* * * 0,7% para el comprador 
-* * * 0,3% a pool para holders
-* * Burn: 
-* * * descuentos en marketplace (no en pago de servicio de suscripción): a definir entre poder canjear 1 token/$1 en compras en cualquier momento o comprar un código de descuento a partir de X monto
-* * * beneficios en servicios sustentables (ie turismo/gastronomía sustentable, cursos de bioconstrucción, etc) - ver si el usuario le transfiere directo al emprendimiento o "compra" un cupón a nosotros para luego canjear con ellos
+  *  Minteo: 1% de lo gastado en marketplace
+  *  Airdrop: 
+     * 0,7% para el comprador 
+     * 0,3% a pool para holders
+  * Burn: 
+    * descuentos en marketplace (no en pago de servicio de suscripción): a definir entre poder canjear 1 token/$1 en compras en cualquier momento o comprar un código de descuento a partir de X monto
+    * beneficios en servicios sustentables (ie turismo/gastronomía sustentable, cursos de bioconstrucción, etc) - ver si el usuario le transfiere directo al emprendimiento o "compra" un cupón a nosotros para luego canjear con ellos
 * Seteo de marketplace en Shopify + ShipTurtle. Pendientes:
-* * que se cierre automáticamente el drawer del carrito luego de agregar productos para que se pueda seguir comprando sin tener que cerrarlo manualmente
-* * conectar subdoiminio tienda.abasta.club 
+  * que se cierre automáticamente el drawer del carrito luego de agregar productos para que se pueda seguir comprando sin tener que cerrarlo manualmente
+  * conectar subdoiminio tienda.abasta.club 
 * Form de creación de usuario con wallet connect: 
- * reutilizar el de prueba KYC, 
- * enviar luego de que el cliente se crea el usuario en el marketplace
+  * reutilizar el de prueba KYC, 
+  * enviar luego de que el cliente se crea el usuario en el marketplace
 
 **SET:**
 * Piloto F&F
