@@ -11,7 +11,9 @@
 * Seteo de marketplace en Shopify + ShipTurtle. Pendientes:
 * * que se cierre automáticamente el drawer del carrito luego de agregar productos para que se pueda seguir comprando sin tener que cerrarlo manualmente
 * * conectar subdoiminio tienda.abasta.club 
-* Form de creación de usuario con wallet connect: reutilizar el de prueba KYC, enviar luego de que el cliente se crea el usuario en el marketplace
+* Form de creación de usuario con wallet connect: 
+ * reutilizar el de prueba KYC, 
+ * enviar luego de que el cliente se crea el usuario en el marketplace
 
 **SET:**
 * Piloto F&F
